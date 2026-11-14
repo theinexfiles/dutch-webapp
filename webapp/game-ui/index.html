@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101c18">
+  <meta name="description" content="A little memory. A little mischief. Play Classic Dutch with friends, or sharpen your instincts at the practice table.">
+  <title>DUTCH — A little memory. A little mischief.</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body data-theme="royal" data-skin="royal">
+  <div class="ambient" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Dutch home"><span class="brand-mark">D<span>♦</span></span><strong>DUTCH<span class="brand-dot">.</span></strong></a>
+    <nav aria-label="Main navigation"><span class="header-note">MEMORY. MISCHIEF. ONE GOOD CALL.</span><button class="quiet" data-action="rules">How to play <span>↗</span></button><button class="icon-button" data-action="settings" aria-label="Appearance settings">⚙</button></nav>
+  </header>
+  <main id="app"></main>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="announcement" aria-live="polite"></div>
+  <dialog id="dialog"><button class="dialog-close icon-button" data-action="close-dialog" aria-label="Close dialog">×</button><div id="dialog-content"></div></dialog>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,3 +1,20 @@
+# Dutch webapp
+
+**The playable game is now implemented.** [Play the private preview](https://dutch-royal-table-inex.beneficialpatio4.chatgpt.site), browse the [game source](webapp/), or read the [current implementation and setup guide](docs/IMPLEMENTATION.md).
+
+Includes Classic gameplay, practice opponents, private code rooms, powers, scoring, three table appearances, two deck styles, and the latest card-animation improvements. The replacement card travels face down throughout. All 30 gameplay and room tests pass.
+
+## Repository layout
+
+- `webapp/`: current game, interface, server, tests, dependencies lockfile and hosting setup.
+- `docs/RULEBOOK.md`: official Classic Dutch v1.0 rules.
+- `docs/IMPLEMENTATION.md`: current features, run instructions, first-build decisions and limitations.
+- Other `docs/` files: preserved foundation specifications, concepts and roadmap.
+
+## Original foundation record (v0.0.1)
+
+The following is preserved as the initial planning milestone. Its documentation-only status describes that earlier milestone, before the playable build above existed.
+
 # dutch-webapp
 
 ## v0.0.1 — Project Foundation

@@ -1,3 +1,5 @@
+> Foundation reference (v0.0.1). This document preserves the original rules discussion and planning status. See [Current implementation](IMPLEMENTATION.md) for what is now built, first-build decisions and remaining work.
+
 # Animation brief
 
 **Status:** proposed effects supporting confirmed gameplay. No production animations exist; durations, assets and rendering technology are undecided. The earlier freeze demo was a visual concept only.

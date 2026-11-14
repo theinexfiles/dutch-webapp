@@ -1,3 +1,5 @@
+> Foundation reference (v0.0.1). This document preserves the original rules discussion and planning status. See [Current implementation](IMPLEMENTATION.md) for what is now built, first-build decisions and remaining work.
+
 # Source and decision status
 
 Source: the user's ChatGPT conversation [Write Dutch rules](https://chatgpt.com/c/6af6df5a-6ae0-83ee-b187-1ca48b334a5e), retrieved 13 November 2026. This foundation transcribes its final Classic Dutch v1.0 rulebook and carries forward explicitly accepted clarifications from the preceding messages. It does not copy unrelated account information or raw chat transcripts into the project.

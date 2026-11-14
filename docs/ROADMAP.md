@@ -1,3 +1,5 @@
+> Foundation reference (v0.0.1). This document preserves the original rules discussion and planning status. See [Current implementation](IMPLEMENTATION.md) for what is now built, first-build decisions and remaining work.
+
 # Roadmap
 
 **Only the documentation foundation is prepared. No implementation milestone below is complete.** No delivery dates are committed.
